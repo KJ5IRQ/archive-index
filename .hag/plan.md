@@ -1,5 +1,5 @@
 # Plan
 
-## 1. Build archive indexer
+## [x] 1. Build archive indexer (completed)
 
 - Inventory ZIP archive members deterministically.
