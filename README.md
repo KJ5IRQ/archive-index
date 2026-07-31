@@ -2,6 +2,8 @@
 
 A CLI tool that lists the contents of a ZIP archive with file sizes, member count, and total size.
 
+Requires Python 3.11 or later.
+
 ## Usage
 
 ```bash
